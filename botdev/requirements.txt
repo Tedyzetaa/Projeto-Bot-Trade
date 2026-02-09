@@ -1,0 +1,4 @@
+# requirements.txt
+
+python-binance==1.0.19 # Use a versão mais recente que for compatível
+python-dotenv==1.0.1

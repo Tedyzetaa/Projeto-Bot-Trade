@@ -1,0 +1,16 @@
+# --- Core System ---
+ccxt>=4.0.0             # Conexão com Binance e outras exchanges (Async)
+pandas>=2.0.0           # Manipulação de dados (DataFrames) e cálculos de indicadores
+numpy>=1.24.0           # Cálculos matemáticos de alta performance (base do Pandas)
+python-dotenv>=1.0.0    # Carregamento de variáveis do arquivo .env
+
+# --- Opcionais / Futuros (Telegram e Gráficos) ---
+# Mantenha estes se você pretende reativar o bot do Telegram ou gerar imagens
+python-telegram-bot>=20.0
+mplfinance>=0.12.9      # Criação de gráficos financeiros (Candles)
+matplotlib>=3.7.0       # Base para o mplfinance
+
+# --- Interface Gráfica (Legado) ---
+# Necessário apenas se você for rodar a interface antiga junto
+customtkinter>=5.2.0
+packaging               # Utilitário de versões (dependência comum)

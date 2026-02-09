@@ -1,0 +1,137 @@
+2026-01-23 20:24:06,041 | ERROR    | exchange:fetch_balance:37 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214246024&recvWindow=10000&signature=b3ab3b922b512a8c120879c5574fec002ec1af0c05b7cfca933735922403d5a1
+2026-01-23 20:24:11,056 | ERROR    | exchange:fetch_balance:37 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214251054&recvWindow=10000&signature=ca6bee2d8462f2c0d3386c6202af022e185c4c7d469f2053e6ae4e388782320e
+2026-01-23 20:24:16,063 | ERROR    | exchange:fetch_balance:37 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214256061&recvWindow=10000&signature=b9aed2350e3c9cc8019006037ebfd46452a7dfe0a451286f80f8ab1554c34fbb
+2026-01-23 20:24:21,074 | ERROR    | exchange:fetch_balance:37 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214261072&recvWindow=10000&signature=5d9a892428ec238a83345e2468d6a8ea0e31e8144cf650bbb2328191541d2dbe
+2026-01-23 20:24:26,079 | ERROR    | exchange:fetch_balance:37 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214266077&recvWindow=10000&signature=022e603b995fd2f05bafaeb72c4c1be04f9de025ea963147871a41bf7658091e
+2026-01-23 20:27:12,445 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:27:17,523 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:27:22,579 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:27:27,635 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:27:32,688 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:27:37,765 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:27:42,825 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:27:47,878 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:27:52,941 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:27:57,993 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:28:03,047 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:28:08,109 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:28:13,171 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:28:18,239 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:28:23,292 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:28:28,349 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:28:33,405 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:28:38,469 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:28:43,519 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:28:48,572 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:28:53,628 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:28:58,678 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:29:03,740 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:29:08,806 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:29:13,861 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:29:26,311 | WARNING  | exchange:__init__:22 - ⚠️ MODO SANDBOX ATIVADO
+2026-01-23 20:29:26,311 | INFO     | engine:start:22 - 🔥 Engine iniciada. Modo Sandbox: True
+2026-01-23 20:29:26,328 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:29:31,383 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:29:36,434 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://testnet.binance.vision/api/v3/exchangeInfo
+2026-01-23 20:29:36,479 | INFO     | engine:stop:30 - 🛑 Parando engine...
+2026-01-23 20:31:19,895 | INFO     | engine:start:22 - 🔥 Engine iniciada. Modo Sandbox: False
+2026-01-23 20:31:19,913 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214679896&recvWindow=10000&signature=3ec9908b360867c155af4b6f8f670993ac8085c397ff38f2d63d8f0dced0c696
+2026-01-23 20:31:24,924 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214684920&recvWindow=10000&signature=931d08a9a1c22b46a06928f51ed6ef77b5da55efc3751450cd48abe0e4d4713f
+2026-01-23 20:31:29,953 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214689951&recvWindow=10000&signature=c869d98c446dd7e34e439f187d2d8cd5bb7b13c6ff53c1343085589fa126ebff
+2026-01-23 20:31:34,970 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214694968&recvWindow=10000&signature=dfd3f26b1fc2914ccd71c29686f3deaef917ea4dbeba27a9eafe8d0e0d1d775d
+2026-01-23 20:31:39,978 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214699975&recvWindow=10000&signature=d750441a7583c555b91ab036fbe2bd1f9fa39e56235d6f9f83a0c16bd747cdda
+2026-01-23 20:31:44,992 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214704989&recvWindow=10000&signature=82fddde12a9255bbcd6b3f981d34b01ec2eead664788015d4dd66039a778ce2c
+2026-01-23 20:31:50,008 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214710006&recvWindow=10000&signature=d6c1ed3aac136dd5ce72ef57247ec62801b8fbacb076d8b6ebd1fa43cb9b2f7a
+2026-01-23 20:31:55,034 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214715032&recvWindow=10000&signature=0a3ce86a2ce909099129113b9dbc89823dbb5d388419193f08e551326a78a467
+2026-01-23 20:32:00,049 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214720047&recvWindow=10000&signature=fb599998e2d68f82a0482442c46b6203f94b782b61ef023cbabc97ae117e2b83
+2026-01-23 20:32:05,081 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214725079&recvWindow=10000&signature=d5de864acf45519aaa473fa80b7642780a4805c0f928a80b8ec02376e47800e0
+2026-01-23 20:32:10,088 | ERROR    | exchange:fetch_balance:43 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214730086&recvWindow=10000&signature=593b66e3475a50252ab8f931168a7c12571a6839f885726f75013cec15f80cf3
+2026-01-23 20:32:15,099 | INFO     | engine:stop:30 - 🛑 Parando engine...
+2026-01-23 20:32:20,016 | INFO     | engine:start:22 - 🔥 Engine iniciada. Modo Sandbox: False
+2026-01-23 20:32:20,032 | ERROR    | exchange:fetch_balance:48 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214740016&recvWindow=10000&signature=7c7cbdc3a49899555e4289ca6cc13915ab8f4e3f78faab634747396733d28ffe
+2026-01-23 20:32:25,040 | INFO     | engine:stop:30 - 🛑 Parando engine...
+2026-01-23 20:32:44,150 | INFO     | engine:start:22 - 🔥 Engine iniciada. Modo Sandbox: False
+2026-01-23 20:32:44,168 | ERROR    | exchange:fetch_balance:48 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214764150&recvWindow=10000&signature=688fff1e52d7ad5637bc4988f6b32875905b90b2890e5ef0c978b17564964061
+2026-01-23 20:32:49,181 | ERROR    | exchange:fetch_balance:48 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214769179&recvWindow=10000&signature=511ed1259d902861bce1953d3b60d4d5951d4692dd1d0cbe0bfac399f2826a26
+2026-01-23 20:32:54,206 | ERROR    | exchange:fetch_balance:48 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214774204&recvWindow=10000&signature=50566509aa607eadf4f518c5d383bfa40540f702600327bedcbeb98ec63163bd
+2026-01-23 20:32:59,218 | ERROR    | exchange:fetch_balance:48 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214779214&recvWindow=10000&signature=3fa94405519b10b00ce3543393cf1c1a50410b076102972055fe659af0ce8146
+2026-01-23 20:33:04,248 | ERROR    | exchange:fetch_balance:48 - Erro ao buscar saldo: binance GET https://api.binance.com/sapi/v1/capital/config/getall?timestamp=1769214784245&recvWindow=10000&signature=6c5b30d75aa18b11411be94ba7988536e7938b3ea09b8bcb6baf84ac9bc8fd46
+2026-01-23 20:33:09,254 | INFO     | engine:stop:30 - 🛑 Parando engine...
+2026-01-23 20:33:50,151 | INFO     | engine:start:22 - 🔥 Engine iniciada. Modo Sandbox: False
+2026-01-23 20:33:50,170 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769214830152&recvWindow=10000&signature=b6f3850276d94f4de8922617f5fe321b621ab01b6b3089b66f8c20c260cb0a80
+2026-01-23 20:33:55,379 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769214835377&recvWindow=10000&signature=bcbecb18329522ff763bbbbd9a4a83f48142278e9a26fae0bf2c621124bb2af7
+2026-01-23 20:34:00,590 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769214840588&recvWindow=10000&signature=d847aa11ed07393d1d050d04ffeed911e51fd606eac53d925442b1fc5535e915
+2026-01-23 20:34:05,797 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769214845795&recvWindow=10000&signature=2cf52624bcf5f51d8246ed36810af55a8b12d19a5fc352328fbb8bd676940023
+2026-01-23 20:34:11,005 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769214851003&recvWindow=10000&signature=6cd635c569ce661126f0f4f04f2a1a3c4b9e1522c3d35cf45701962f1d56565b
+2026-01-23 20:34:16,009 | INFO     | engine:stop:30 - 🛑 Parando engine...
+2026-01-23 20:40:46,310 | INFO     | engine:start:22 - 🔥 Engine iniciada. Modo Sandbox: False
+2026-01-23 20:40:46,328 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215246311&recvWindow=10000&signature=dfcf5fbd3673b9660482ffb18daf3d2a17090e91bd44b97cd2f640d6fa12d1df
+2026-01-23 20:40:51,546 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215251544&recvWindow=10000&signature=763b210d50e2938aa7e67b62d25f38f43657c8fc1aa36aa626d0dc170fe1fe8f
+2026-01-23 20:40:56,763 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215256761&recvWindow=10000&signature=d7f8d89e4bbac24089ad6647395d6df33dce79548c385a09a490a084138546ca
+2026-01-23 20:41:01,980 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215261978&recvWindow=10000&signature=a106a6137119759c060ff73203ecc411ef2c02ae76d1f27c4c5845715e6d440a
+2026-01-23 20:41:07,186 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215267185&recvWindow=10000&signature=b37939bab33f1739f9392d572093c9e7cad00ed51825d9a61b6160643dae173e
+2026-01-23 20:41:12,397 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215272394&recvWindow=10000&signature=0e33db6b8e4f0b17a175178a6c969ccdc54d1fdd38ee4cf1ca58f98a2bdc004d
+2026-01-23 20:41:17,613 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215277611&recvWindow=10000&signature=d9a7dcfff383aaf0ef1cebc3ef838ede031b86ac6ad21e3780d3d18002835983
+2026-01-23 20:41:22,826 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215282823&recvWindow=10000&signature=6766387572e3a6ba5e55e10b8b7055b1d7b514f895cf0dd62e4c0ff542aa2617
+2026-01-23 20:41:28,038 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215288036&recvWindow=10000&signature=e30a08072a84a6a2ccbc1a248e3459af06eb77625c3c78a7cd200ca067fe6854
+2026-01-23 20:41:33,251 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215293249&recvWindow=10000&signature=19a7749a0d8288660bbaf728386d3b82989b726792a13e1ad30e5d62b1ce89a4
+2026-01-23 20:41:38,455 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215298453&recvWindow=10000&signature=ed46ab054abbe6cc9b4a5b443e2eff722cca1931a36e0ed64b599a3e06d693cd
+2026-01-23 20:41:43,654 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215303653&recvWindow=10000&signature=4682924de52fb326ccdeddc636324b1d4a446630be6c63f67269c00f780a38ea
+2026-01-23 20:41:48,873 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215308871&recvWindow=10000&signature=68115e4d5186ed2e702f586d441ea54ddf82b1fe1203f990b3b2ae846188bef6
+2026-01-23 20:41:54,086 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215314084&recvWindow=10000&signature=a95eb8a970a5c712fd0deddd9e260b6b8f2a9a8119898865a3c6e0d8656639c3
+2026-01-23 20:41:59,297 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215319295&recvWindow=10000&signature=6c0c7f49228263957c136969cdc1af9cadb9fb29e6904a6d661e2817f33ba215
+2026-01-23 20:42:04,505 | ERROR    | exchange:fetch_balance:56 - Erro ao buscar saldo (Raw Spot): binance GET https://api.binance.com/api/v3/account?timestamp=1769215324502&recvWindow=10000&signature=e13d32a2077f51c517952881f1c24669645bef3f9c002be24803f3544ddae620
+2026-01-23 20:42:09,514 | INFO     | engine:stop:30 - 🛑 Parando engine...
+2026-01-23 20:43:34,850 | INFO     | engine:start:22 - 🔥 Engine iniciada. Modo Sandbox: False
+2026-01-23 20:43:41,460 | CRITICAL | main:main:32 - Erro fatal não tratado: object float can't be used in 'await' expression
+Traceback (most recent call last):
+  File "c:\R1\trade7\main.py", line 28, in main
+    await engine.start()
+  File "c:\R1\trade7\core\engine.py", line 26, in start
+    await self._cycle()
+  File "c:\R1\trade7\core\engine.py", line 37, in _cycle
+    balance = await self.exchange.fetch_balance()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: object float can't be used in 'await' expression
+2026-01-23 20:43:41,461 | INFO     | engine:stop:30 - 🛑 Parando engine...
+2026-01-23 20:45:43,681 | WARNING  | exchange:__init__:26 - ⚠️ MODO SANDBOX ATIVADO
+2026-01-23 20:45:43,681 | INFO     | engine:start:26 - 🔥 Engine Síncrona iniciada. Modo Sandbox: True
+2026-01-23 20:45:46,397 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:45:53,791 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:46:00,962 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:46:08,082 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:46:14,988 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:46:22,141 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:46:29,273 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:46:36,463 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:46:43,479 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:46:51,260 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:46:58,474 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:47:05,469 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:47:12,751 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:47:19,679 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:47:26,743 | INFO     | engine:_cycle_sync:49 - Saldo: $10000.00 | Trades Abertos: 0
+2026-01-23 20:47:28,499 | INFO     | engine:stop:37 - 🛑 Parando engine...
+2026-01-23 20:52:16,127 | WARNING  | exchange:__init__:26 - ⚠️ MODO SANDBOX ATIVADO
+2026-01-23 20:55:29,199 | WARNING  | exchange:__init__:26 - ⚠️ MODO SANDBOX ATIVADO
+2026-01-23 20:55:35,770 | INFO     | engine:start:30 - 🔥 Engine Iniciada. Sandbox: True
+2026-01-23 20:55:42,581 | INFO     | engine:stop:38 - 🛑 Parando engine...
+2026-01-23 21:02:42,990 | WARNING  | exchange:__init__:26 - ⚠️ MODO SANDBOX ATIVADO
+2026-01-23 21:02:45,847 | INFO     | engine:start:28 - 🔥 Engine SMA 13/21 Iniciada. Sandbox: True
+2026-01-23 21:03:42,600 | INFO     | engine:stop:36 - 🛑 Parando engine...
+2026-01-23 21:04:33,301 | WARNING  | exchange:__init__:26 - ⚠️ MODO SANDBOX ATIVADO
+2026-01-23 21:04:38,399 | INFO     | engine:start:32 - 🔥 Engine Iniciada. Sandbox: True
+2026-01-23 21:08:42,752 | WARNING  | exchange:__init__:26 - ⚠️ MODO SANDBOX ATIVADO
+2026-01-23 21:09:07,666 | INFO     | engine:start:34 - 🔥 Engine Iniciada. Sandbox: True
+2026-01-23 21:11:32,840 | WARNING  | exchange:__init__:26 - ⚠️ MODO SANDBOX ATIVADO
+2026-01-23 21:11:36,322 | INFO     | engine:start:34 - 🔥 Engine Iniciada. Sandbox: True
+2026-01-23 21:11:54,217 | INFO     | engine:stop:42 - 🛑 Parando engine...
+2026-01-23 21:12:38,373 | INFO     | engine:start:34 - 🔥 Engine Iniciada. Sandbox: False
+2026-01-23 21:13:01,221 | INFO     | engine:stop:42 - 🛑 Parando engine...
+2026-01-23 21:16:14,151 | INFO     | engine:start:34 - 🔥 Engine Iniciada. Sandbox: False
+2026-01-23 21:16:41,802 | INFO     | engine:stop:42 - 🛑 Parando engine...
+2026-01-23 21:24:34,702 | INFO     | engine:start:34 - 🔥 Engine Iniciada. Sandbox: False
+2026-01-23 21:25:25,351 | INFO     | engine:stop:42 - 🛑 Parando engine...
+2026-01-23 21:31:25,780 | INFO     | engine:start:34 - 🔥 Engine Iniciada. Sandbox: False
+2026-01-23 21:35:59,068 | INFO     | engine:start:34 - 🔥 Engine Iniciada. Sandbox: False
+2026-01-23 21:36:29,282 | INFO     | engine:stop:42 - 🛑 Parando engine...
